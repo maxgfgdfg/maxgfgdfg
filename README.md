@@ -23,11 +23,10 @@ Currently experimenting with new ideas, tools, and fullstack prototypes right he
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| [**pulse-api**](https://github.com/maxgfgdfg/pulse-api) | Lightweight HTTP uptime & latency monitoring REST API with check history, stats, and Docker support. | TypeScript, Node.js, Docker |
+| [**devboard-ui**](https://github.com/maxgfgdfg/devboard-ui) | Minimalist dark-mode Kanban & sprint task board with filtering, search, and `localStorage` persistence. | React, TypeScript, Vite |
+| [**envguard-cli**](https://github.com/maxgfgdfg/envguard-cli) | Zero-dependency CLI & library to validate `.env` files against annotated `.env.example` rules in CI/CD. | TypeScript, Node.js, CLI |
 | [**hype-lab**](https://github.com/maxgfgdfg/hype-lab) | Experimental playground for wild ideas, scripts & prototypes. | JavaScript |
-<!--
-| [**project-two**](https://github.com/maxgfgdfg/project-two) | Short one-line summary of what it does and why it matters. | TypeScript, React, Node.js |
-| [**project-three**](https://github.com/maxgfgdfg/project-three) | Short one-line summary of the problem it solves. | Next.js, PostgreSQL, Docker |
--->
 
 ---
 
