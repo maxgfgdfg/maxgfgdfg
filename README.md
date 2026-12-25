@@ -1,5 +1,7 @@
 <img alt="Elliot Alderson — Fullstack Developer" src="./assets/header-dark.svg" width="100%">
 
+**English** · [Русский](#русский)
+
 ## About Me
 
 Hello, friend. I'm Elliot — a fullstack developer focused on building reliable web applications end-to-end. I care about clean architecture, pragmatic engineering decisions, and shipping fast, responsive interfaces backed by well-structured APIs.
@@ -48,3 +50,35 @@ Currently experimenting with new ideas, tools, and fullstack prototypes right he
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Elliot-161b22?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/handle)
 [![Portfolio](https://img.shields.io/badge/Portfolio-example.com-161b22?style=flat-square&logo=googlechrome&logoColor=4285F4)](https://example.com)
 -->
+
+---
+
+## Русский
+
+[English](#about-me) · **Русский**
+
+### Обо мне
+
+Hello, friend. Я Elliot — fullstack-разработчик, делаю веб-приложения под ключ: от архитектуры API и баз данных до быстрых и удобных интерфейсов. Ценю чистый код, прагматичные инженерные решения и понятный DX.
+
+Здесь на GitHub публикую рабочие пет-проекты, инструменты и прототипы. *(Стек технологий указан в таблице [выше](#tech-stack).)*
+
+### Избранные проекты
+
+| Проект | Описание | Стек |
+| :--- | :--- | :--- |
+| [**pulse-api**](https://github.com/maxgfgdfg/pulse-api) | Лёгкий REST API для мониторинга HTTP-доступности и латентности с историей проверок, статистикой и Docker. | TypeScript, Node.js, Docker |
+| [**devboard-ui**](https://github.com/maxgfgdfg/devboard-ui) | Минималистичная тёмная Kanban-доска спринтов с поиском, фильтрами и сохранением в `localStorage`. | React, TypeScript, Vite |
+| [**envguard-cli**](https://github.com/maxgfgdfg/envguard-cli) | Zero-dependency CLI и библиотека для валидации `.env` файлов по правилам из `.env.example` в CI/CD. | TypeScript, Node.js, CLI |
+| [**hype-lab**](https://github.com/maxgfgdfg/hype-lab) | Экспериментальная песочница для идей, скриптов и быстрых прототипов. | JavaScript |
+
+### На чём фокусируюсь
+
+- **Полный цикл разработки** — от схемы БД и API до продуманного интерфейса и деплоя.
+- **Поддерживаемый типизированный код** — чёткие границы модулей, предсказуемое состояние, простые абстракции.
+- **Производительность и DX** — отзывчивый клиент, компактные запросы, быстрый локальный запуск и CI.
+- **Быстрое прототипирование** — оперативно собираю рабочий PoC и довожу до ума то, что реально полезно.
+
+### Связаться
+
+[![GitHub](https://img.shields.io/badge/GitHub-maxgfgdfg-161b22?style=flat-square&logo=github&logoColor=FFFFFF)](https://github.com/maxgfgdfg)
