@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img alt="Elliot Alderson — Fullstack Developer" src="./assets/header-light.svg" width="100%">
-</picture>
+<img alt="Elliot Alderson — Fullstack Developer" src="./assets/header-dark.svg" width="100%">
 
 ## About Me
 
@@ -17,8 +14,8 @@ Currently experimenting with new ideas, tools, and fullstack prototypes right he
 | :--- | :--- |
 | **Frontend** | ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![HTML5](https://img.shields.io/badge/HTML%2FCSS-161b22?style=flat-square&logo=html5&logoColor=E34F26) |
 | **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![Express](https://img.shields.io/badge/Express-161b22?style=flat-square&logo=express&logoColor=FFFFFF) ![Fastify](https://img.shields.io/badge/Fastify-161b22?style=flat-square&logo=fastify&logoColor=FFFFFF) ![REST APIs](https://img.shields.io/badge/REST%20APIs-161b22?style=flat-square&logo=openapiinitiative&logoColor=6BA539) ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB) |
-| **Data & Infra** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=4169E1) ![Redis](https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis&logoColor=FF4438) ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=FCC624) |
-| **Tooling** | ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-161b22?style=flat-square&logo=githubactions&logoColor=2088FF) ![Vite](https://img.shields.io/badge/Vite-161b22?style=flat-square&logo=vite&logoColor=646CFF) |
+| **Data & Infra** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=699ECA) ![Redis](https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis&logoColor=FF4438) ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=FCC624) |
+| **Tooling** | ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-161b22?style=flat-square&logo=githubactions&logoColor=58A6FF) ![Vite](https://img.shields.io/badge/Vite-161b22?style=flat-square&logo=vite&logoColor=646CFF) |
 
 ---
 
