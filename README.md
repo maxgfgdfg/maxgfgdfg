@@ -4,9 +4,9 @@
 
 ## About Me
 
-Hello, friend. I'm Elliot — a fullstack developer focused on building reliable web applications end-to-end. I care about clean architecture, pragmatic engineering decisions, and shipping fast, responsive interfaces backed by well-structured APIs.
+Hello, friend. I'm Elliot, a fullstack developer building web apps across the frontend, backend, and database. I like keeping architectures simple, APIs predictable, and interfaces fast.
 
-Currently experimenting with new ideas, tools, and fullstack prototypes right here on GitHub.
+Most of what's here is small tools, APIs, and prototypes I'm working on.
 
 ---
 
@@ -25,19 +25,19 @@ Currently experimenting with new ideas, tools, and fullstack prototypes right he
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| [**pulse-api**](https://github.com/maxgfgdfg/pulse-api) | Lightweight HTTP uptime & latency monitoring REST API with check history, stats, and Docker support. | TypeScript, Node.js, Docker |
-| [**devboard-ui**](https://github.com/maxgfgdfg/devboard-ui) | Minimalist dark-mode Kanban & sprint task board with filtering, search, and `localStorage` persistence. | React, TypeScript, Vite |
-| [**envguard-cli**](https://github.com/maxgfgdfg/envguard-cli) | Zero-dependency CLI & library to validate `.env` files against annotated `.env.example` rules in CI/CD. | TypeScript, Node.js, CLI |
+| [**pulse-api**](https://github.com/maxgfgdfg/pulse-api) | HTTP uptime and latency monitoring REST API with check history, stats, and Docker support. | TypeScript, Node.js, Docker |
+| [**devboard-ui**](https://github.com/maxgfgdfg/devboard-ui) | Dark-mode Kanban board for sprint tasks with search, filters, and `localStorage` persistence. | React, TypeScript, Vite |
+| [**envguard-cli**](https://github.com/maxgfgdfg/envguard-cli) | CLI and library for validating `.env` files against annotated `.env.example` rules in CI/CD. | TypeScript, Node.js, CLI |
 | [**hype-lab**](https://github.com/maxgfgdfg/hype-lab) | Experimental playground for wild ideas, scripts & prototypes. | JavaScript |
 
 ---
 
 ## What I Focus On
 
-- **End-to-end delivery** — taking features from database schema and API design through polished UI and deployment.
-- **Maintainable, typed codebases** — clear module boundaries, predictable state, and readable abstractions.
-- **Performance & DX** — snappy client interactions, lean queries, and smooth local/CI workflows.
-- **Rapid prototyping** — turning rough ideas into working proof-of-concepts quickly, then iterating on what works.
+- Taking features from database schema and API routes to the frontend and deployment.
+- Writing typed code with clear module boundaries and predictable state.
+- Keeping client interactions responsive, queries lean, and local or CI setups fast.
+- Turning rough ideas into working prototypes quickly, then keeping what holds up.
 
 ---
 
@@ -59,25 +59,25 @@ Currently experimenting with new ideas, tools, and fullstack prototypes right he
 
 ### Обо мне
 
-Hello, friend. Я Elliot — fullstack-разработчик, делаю веб-приложения под ключ: от архитектуры API и баз данных до быстрых и удобных интерфейсов. Ценю чистый код, прагматичные инженерные решения и понятный DX.
+Hello, friend. Я Elliot, fullstack-разработчик. Пишу веб-приложения целиком: базу, API и фронтенд. Стараюсь держать архитектуру простой, API предсказуемым, а интерфейсы быстрыми.
 
-Здесь на GitHub публикую рабочие пет-проекты, инструменты и прототипы. *(Стек технологий указан в таблице [выше](#tech-stack).)*
+Здесь выкладываю небольшие инструменты, API и прототипы, над которыми работаю. *(Стек указан в таблице [выше](#tech-stack).)*
 
 ### Избранные проекты
 
 | Проект | Описание | Стек |
 | :--- | :--- | :--- |
-| [**pulse-api**](https://github.com/maxgfgdfg/pulse-api) | Лёгкий REST API для мониторинга HTTP-доступности и латентности с историей проверок, статистикой и Docker. | TypeScript, Node.js, Docker |
-| [**devboard-ui**](https://github.com/maxgfgdfg/devboard-ui) | Минималистичная тёмная Kanban-доска спринтов с поиском, фильтрами и сохранением в `localStorage`. | React, TypeScript, Vite |
-| [**envguard-cli**](https://github.com/maxgfgdfg/envguard-cli) | Zero-dependency CLI и библиотека для валидации `.env` файлов по правилам из `.env.example` в CI/CD. | TypeScript, Node.js, CLI |
+| [**pulse-api**](https://github.com/maxgfgdfg/pulse-api) | REST API для проверки HTTP-доступности и задержки, с историей проверок, статистикой и Docker. | TypeScript, Node.js, Docker |
+| [**devboard-ui**](https://github.com/maxgfgdfg/devboard-ui) | Тёмная Kanban-доска для спринтов с поиском, фильтрами и сохранением в `localStorage`. | React, TypeScript, Vite |
+| [**envguard-cli**](https://github.com/maxgfgdfg/envguard-cli) | CLI и библиотека без зависимостей для проверки `.env` по правилам из `.env.example` в CI/CD. | TypeScript, Node.js, CLI |
 | [**hype-lab**](https://github.com/maxgfgdfg/hype-lab) | Экспериментальная песочница для идей, скриптов и быстрых прототипов. | JavaScript |
 
 ### На чём фокусируюсь
 
-- **Полный цикл разработки** — от схемы БД и API до продуманного интерфейса и деплоя.
-- **Поддерживаемый типизированный код** — чёткие границы модулей, предсказуемое состояние, простые абстракции.
-- **Производительность и DX** — отзывчивый клиент, компактные запросы, быстрый локальный запуск и CI.
-- **Быстрое прототипирование** — оперативно собираю рабочий PoC и довожу до ума то, что реально полезно.
+- Доводить задачи от схемы БД и маршрутов API до фронтенда и деплоя.
+- Писать типизированный код с понятными границами модулей и предсказуемым состоянием.
+- Держать клиент отзывчивым, запросы короткими, а локальный запуск и CI быстрыми.
+- Быстро собирать рабочие прототипы и оставлять то, что реально работает.
 
 ### Связаться
 
