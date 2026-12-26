@@ -9,6 +9,8 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=py&theme=dark" height="40" alt="python logo" />
   <img width="12" />
+  <img src="https://skillicons.dev/icons?i=rust&theme=dark" height="40" alt="rust logo" />
+  <img width="12" />
   <img src="https://skillicons.dev/icons?i=react&theme=dark" height="40" alt="react logo" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" height="40" alt="nextjs logo" />
@@ -61,19 +63,16 @@
 <p align="center">
   <a href="https://maxgfgdfg.github.io">Portfolio</a> ·
   <a href="https://github.com/maxgfgdfg/nexus-ops">nexus-ops</a> ·
+  <a href="https://github.com/maxgfgdfg/holdem-hud">holdem-hud</a> ·
   <a href="https://github.com/maxgfgdfg/hype-lab">hype-lab</a>
 </p>
 
 ###
 
 <p align="center">
-  <img alt="GitHub stats" src="https://github-readme-stats-fast.vercel.app/api?username=maxgfgdfg&theme=bear&show_icons=true&hide_border=true&count_private=true" />
-</p>
-
-###
-
-<p align="center">
-  <img alt="GitHub trophies" src="https://github-profile-trophy-tawny.vercel.app/?username=maxgfgdfg&theme=radical&no-frame=true&no-bg=true&margin-w=4" />
+  <img height="165" alt="GitHub stats" src="https://github-readme-stats-fast.vercel.app/api?username=maxgfgdfg&theme=bear&show_icons=true&hide_border=true&count_private=true" />
+  <img width="12" />
+  <img height="165" alt="Top languages" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=maxgfgdfg&layout=compact&theme=bear&hide_border=true" />
 </p>
 
 ###
