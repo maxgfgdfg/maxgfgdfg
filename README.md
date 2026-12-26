@@ -1,4 +1,4 @@
-<h1 align="center">⚡ Elliot Alderson / fullstack developer</h1>
+<h1 align="center">⚡ Elliot Alderson / fullstack-разработчик</h1>
 
 ###
 
@@ -61,7 +61,7 @@
 ###
 
 <p align="center">
-  <a href="https://maxgfgdfg.github.io">Portfolio</a> ·
+  <a href="https://maxgfgdfg.github.io">Портфолио</a> ·
   <a href="https://github.com/maxgfgdfg/nexus-ops">nexus-ops</a> ·
   <a href="https://github.com/maxgfgdfg/holdem-hud">holdem-hud</a> ·
   <a href="https://github.com/maxgfgdfg/hype-lab">hype-lab</a>
@@ -70,9 +70,9 @@
 ###
 
 <p align="center">
-  <img height="165" alt="GitHub stats" src="https://github-readme-stats-fast.vercel.app/api?username=maxgfgdfg&theme=bear&show_icons=true&hide_border=true&count_private=true" />
+  <img height="165" alt="Статистика GitHub" src="https://github-readme-stats-fast.vercel.app/api?username=maxgfgdfg&theme=bear&show_icons=true&hide_border=true&count_private=true&locale=ru" />
   <img width="12" />
-  <img height="165" alt="Top languages" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=maxgfgdfg&layout=compact&theme=bear&hide_border=true" />
+  <img height="165" alt="Популярные языки" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=maxgfgdfg&layout=compact&theme=bear&hide_border=true&locale=ru" />
 </p>
 
 ###
